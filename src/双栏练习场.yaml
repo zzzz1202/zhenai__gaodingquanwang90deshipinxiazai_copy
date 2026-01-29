@@ -1,0 +1,197 @@
+$schema: Dialog
+
+对话:
+  标题: 爬取网页视频
+
+  大纲列表:
+
+    - 标题: 1. 安装 you-get
+      等级: 1
+    - 标题: 2. 安装 ffmpeg
+      等级: 1
+    - 标题: 3. 爬取网页视频
+      等级: 1
+
+      
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
+
+    - 大纲:
+        标题: 1. you-get 模块安装
+        等级: 1
+    - 发言:
+        谁: 吴枫
+        说:
+        - win+R 打开运行窗口，输入 cmd，打开终端(cmd)   
+        - |
+         在终端输入以下指令，然后按回车键运行。
+         ```python
+         pip install you-get
+         ```
+    - 图片:  #替换
+        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 如上图显示含有【successfully installed】字样的内容，即为安装成功。
+
+
+    - 大纲:
+        标题: 2. ffmpeg 库安装
+        等级: 1
+    - 发言:
+        谁: 吴枫
+        说:
+        - 点击下载👉<a href="https://res.pandateacher.com/8LDS2M3C1677580586370.7z" target="_blank"><strong><font color=0000FF>ffmpeg 安装包</strong></font></a>
+
+    # - 图片: #替换
+    #     地址: https://res.pandateacher.com/9D9PPWSP1674045168894.png
+    # - 发言:
+    #     谁: 吴枫
+    #     说:
+    #     - 网页打开后如下图显示。
+    # - 图片: 
+    #     地址: https://res.pandateacher.com/9D9PPWSP1674045168894.png
+    # - 发言:
+    #     谁: 吴枫
+    #     说:
+    #     - 进入下载界面后，我们点击图中所示的链接下载安装包。
+    # - 图片: 
+    #     地址: https://res.pandateacher.com/DIPQLY521674045170750.png
+    # - 发言:
+    #     谁: 吴枫
+    #     说:
+    #     - 在浏览器左下角或右上角的【下载内容】找到文件，选择【在文件夹中显示】。
+    # - 图片: 
+    #     地址: https://res.pandateacher.com/MKF7QHT91674045165738.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来将文件解压，可以选择解压在**指定的位置**或**当前位置**(即压缩文件位置)。
+    - 图片: 
+        地址: https://res.pandateacher.com/K9TLFN6X1674045168245.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 现在我们需要进行一些环境配置，首先将解压得到的文件夹双击打开。
+    - 图片: 
+        地址: https://res.pandateacher.com/1P4DHHUK1674045167774.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 选中【bin】文件夹，点击【主页】。
+    - 图片: 
+        地址: https://res.pandateacher.com/IBAJE29E1674045165984.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 点击【复制路径】，将 **bin** 文件路径复制到剪贴板。
+    - 图片: 
+        地址: https://res.pandateacher.com/4YMF397O1674045166136.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来回到桌面选中【此电脑】，点击右键选择【属性】，打开高级系统设置。
+    - 图片: 
+        地址: https://res.pandateacher.com/NP859QKX1674045169874.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 点击【环境变量】，选择**系统变量**中的【Path】双击打开。
+    - 图片: 
+        地址: https://res.pandateacher.com/LZSFMTAI1674045169192.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 选择【新建】，然后在最后一行光标闪烁处粘贴刚刚复制的文件路径，并将前后的两个**"**符号删掉，确认无误后点击【确定】保存。
+    - 图片: 
+        地址: https://res.pandateacher.com/NBWNUCW91674045167236.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 配置完成后，我们需要检查 ffmpeg 是否安装成功。
+        - |
+         按下【Win+R】键打开**终端**，输入以下指令后，按回车键运行。
+         ```python
+         ffmpeg -version
+         ```
+        - 如果运行后终端出现以下内容，则为安装成功。
+    - 图片: 
+        地址: https://res.pandateacher.com/B2FY3NAN1674045165851.png
+
+
+    - 大纲:
+        标题: 3. 爬取网页视频
+        等级: 1
+    - 发言:
+        谁: 吴枫
+        说:
+        - |
+         打开一个新的终端，复制如下指令粘贴进去，并按回车键运行。
+         ```python
+         you-get https://www.bilibili.com/video/BV1PD4y1n7rA/
+         ```
+    - 图片:  
+        地址: https://res.pandateacher.com/WMB1GNGJ1674115452905.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - you-get 下载的文件默认存放位置为【用户文件夹】。
+        - 我们找到【此电脑--本地磁盘(C:)--用户】,然后找到以你所设置的**用户名称**命名的文件夹，双击打开它。
+    - 图片: 
+        地址: https://res.pandateacher.com/XEZNP5OG1674116468782.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 现在你就能看到刚刚下载的视频了。
+    - 图片: 
+        地址: https://res.pandateacher.com/VPYRO5811674116469931.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 但是你会发现，这个视频格式没法直接打开，接下来跟随我的步骤一起转换视频格式。
+        - |
+         首先，复制下方链接粘贴在谷歌浏览器中，按回车键。
+         ```python
+         www.xunjieshipin.com
+         ```
+    - 图片: 
+        地址: https://res.pandateacher.com/9K8JKBON1674116467013.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来找到【在线转换-- FLV 转 MP4】。
+    - 图片: 
+        地址: https://res.pandateacher.com/4IZF1LBA1674116471851.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来在该页面上传文件。
+    - 图片: 
+        地址: https://res.pandateacher.com/P94FL1UQ1674116471636.png
+
+    - 发言:
+        谁: 吴枫
+        说:
+        - 稍等一会，等待视频转换好后选择下载。
+    - 图片: 
+        地址: https://res.pandateacher.com/2MU6N2K11674116467159.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在弹出的网页中，点击视频**右下角的三个小点***，选择【下载】，然后在网页左下角打开文件。
+    - 图片: 
+        地址: https://res.pandateacher.com/R12IJQR21674116469962.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在弹出的播放器设置界面，点击【推荐设置--完成】，就可以播放下载好的视频了。
+    - 图片: 
+        地址: https://res.pandateacher.com/LIMHMVOX1674116468627.png
+
+    - 发言:
+        谁: 吴枫
+        说:
+        - 当然，你也可以下载其他的视频播放软件或者格式工厂，来解决播放问题！
